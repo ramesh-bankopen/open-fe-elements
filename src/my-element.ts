@@ -1,6 +1,7 @@
 import { LitElement, css, html, unsafeCSS } from 'lit'
 import { customElement, property } from 'lit/decorators.js'
-import './components/button'
+import './components/button';
+import './components/accounts'
 
 import tailwind from './tailwind.css?inline'
 
@@ -26,11 +27,8 @@ export class MyElement extends LitElement {
 
   render() {
     return html`
-      <div class="font-semibold">Lit component</div>
-      <p class="text-5xl">Hello ${this.count}</p>
-      <button @click=${this.onClick}>Increase count</button>
-
-      <opm-button></opm-button>
+      <!-- <opm-button></opm-button> -->
+      <opm-accounts></opm-accounts>
     `
   }
 
@@ -41,7 +39,7 @@ export class MyElement extends LitElement {
   static styles = [
     unsafeCSS(tailwind),
     css`
-      :host {
+      /* :host {
         max-width: 1280px;
         margin: 0 auto;
         padding: 2rem;
@@ -108,8 +106,8 @@ export class MyElement extends LitElement {
         }
         button {
           background-color: #f9f9f9;
-        }
-      }
+        } 
+      }*/
     `,
   ]
 }

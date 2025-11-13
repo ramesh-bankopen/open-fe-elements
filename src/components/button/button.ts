@@ -3,7 +3,7 @@ import { customElement, property } from 'lit/decorators.js'
 
 @customElement('opm-button')
 export class OPMButton extends LitElement {
-  @property() label = 'Click Me'
+  @property() label = 'Click Me here'
 
   static styles = css`
     button {

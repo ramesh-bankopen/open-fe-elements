@@ -1,1 +1,1 @@
-export { OPMButton } from './button'
+export { OPMButton } from './button';
